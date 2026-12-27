@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
+<base href="../">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DOBN CAPITAL — Quản Lý Quỹ Đầu Tư</title>
+<title>DOBN CAPITAL — Investment Fund Management</title>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Sora:wght@200;300;400;500;600&display=swap" rel="stylesheet">
@@ -691,6 +692,16 @@ h2.sec-h2.light{color:var(--white);}
   .gm-img:first-child{grid-column:1/3;}
   .gm-img:nth-child(2){grid-column:auto;grid-row:auto;}
 }
+
+.hr{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.lang{position:relative;font:500 .75rem var(--ff-b)}
+.lang summary{display:flex;align-items:center;gap:6px;cursor:pointer;list-style:none;background:var(--ink);color:#fff;padding:4px 10px;border-radius:20px}
+.lang summary::-webkit-details-marker{display:none}
+.lang svg{width:18px;height:18px;flex:none}
+.lang-menu{position:absolute;right:0;top:calc(100% + 6px);z-index:9999;background:#fff;border-radius:10px;padding:8px;min-width:160px;box-shadow:0 8px 28px rgba(0,0,0,.2)}
+.lang-menu a{display:flex;align-items:center;gap:10px;padding:8px;color:#222 !important;text-decoration:none;white-space:nowrap}
+.lang-menu a:hover{background:#f3f3f3}
+.lang-menu a.on{font-weight:700;text-decoration:underline}
 </style>
 </head>
 <body>
@@ -699,7 +710,7 @@ h2.sec-h2.light{color:var(--white);}
 <header>
   <div class="logo"><img src="DOBN/logo.jpg"></div>
   <nav>
-    <a href="index.html" class="active"><i class="fas fa-home"></i> Homepage</a>
+    <a href="eng/index.html" class="active"><i class="fas fa-home"></i> Homepage</a>
     <a href="about.html"><i class="fas fa-building"></i> About Us</a>
     <a href="products.html"><i class="fas fa-briefcase"></i> Products</a>
     <a href="customer.html" class="highlight-nav"><i class="fas fa-user-tie"></i> Services</a>
@@ -709,9 +720,12 @@ h2.sec-h2.light{color:var(--white);}
     <a href="news.html"><i class="fas fa-newspaper"></i> News</a>
     <a href="support.html"><i class="fas fa-headset"></i> Support</a>
   </nav>
+  <div class="hr">
+  <details class="lang"><summary><svg viewBox="0 0 20 20"><clipPath id="c"><circle cx="10" cy="10" r="10"/></clipPath><g clip-path="url(#c)"><path fill="#012169" d="M0 0h20v20H0z"/><path stroke="#fff" stroke-width="4" d="M0 0l20 20M20 0L0 20"/><path stroke="#c8102e" stroke-width="1.5" d="M0 0l20 20M20 0L0 20"/><path stroke="#fff" stroke-width="6" d="M10 0v20M0 10h20"/><path stroke="#c8102e" stroke-width="3.5" d="M10 0v20M0 10h20"/></g></svg> EN ▾</summary><div class="lang-menu"><a href="index.html"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#da251d"/><path fill="#ff0" d="M10 4l1.4 4.1h4.3l-3.5 2.6 1.3 4.2L10 12.4l-3.5 2.5 1.3-4.2-3.5-2.6h4.3z"/></svg> Vietnam</a><a href="eng/index.html" class="on"><svg viewBox="0 0 20 20"><clipPath id="c"><circle cx="10" cy="10" r="10"/></clipPath><g clip-path="url(#c)"><path fill="#012169" d="M0 0h20v20H0z"/><path stroke="#fff" stroke-width="4" d="M0 0l20 20M20 0L0 20"/><path stroke="#c8102e" stroke-width="1.5" d="M0 0l20 20M20 0L0 20"/><path stroke="#fff" stroke-width="6" d="M10 0v20M0 10h20"/><path stroke="#c8102e" stroke-width="3.5" d="M10 0v20M0 10h20"/></g></svg> English</a></div></details>
   <div class="auth-buttons">
-    <button class="btn-login">Đăng Nhập</button>
-    <button class="btn-register">Mở Tài Khoản</button>
+    <button class="btn-login">Log In</button>
+    <button class="btn-register">Open Account</button>
+  </div>
   </div>
 </header>
 
@@ -740,20 +754,20 @@ h2.sec-h2.light{color:var(--white);}
   </div>
 
   <div class="hero-content">
-    <div class="hero-eyebrow"><span></span>DOBN Capital &nbsp;—&nbsp; Quản Lý Quỹ Đầu Tư</div>
+    <div class="hero-eyebrow"><span></span>DOBN Capital &nbsp;—&nbsp; Investment Fund Management</div>
     <h1 class="hero-h1">
-      Kiến Tạo<br>
-      <em>Tài Sản Vượt Trội.</em>
+      Building<br>
+      <em>Exceptional Wealth.</em>
     </h1>
     <p class="hero-tagline">
       Dedication <span class="dot">·</span> Opportunity <span class="dot">·</span> Beyond <span class="dot">·</span> Network
     </p>
     <p class="hero-desc">
-      Công ty quản lý quỹ độc lập, kết hợp phân tích định lượng chuyên sâu với triết lý đầu tư có trách nhiệm — kiến tạo giá trị bền vững cho nhà đầu tư Việt Nam.
+      An independent fund manager combining deep quantitative analysis with responsible investing to create lasting value for Vietnamese investors.
     </p>
     <div class="hero-actions">
-      <a href="products.html" class="btn-hero-primary"><i class="fas fa-briefcase"></i> Khám Phá Sản Phẩm</a>
-      <a href="about.html" class="btn-hero-ghost"><i class="fas fa-play-circle"></i> Về Chúng Tôi</a>
+      <a href="products.html" class="btn-hero-primary"><i class="fas fa-briefcase"></i> Explore Products</a>
+      <a href="about.html" class="btn-hero-ghost"><i class="fas fa-play-circle"></i> About Us</a>
     </div>
   </div>
 
@@ -761,25 +775,25 @@ h2.sec-h2.light{color:var(--white);}
   <div class="hero-stats-panel">
     <div class="hsp-item">
       <div class="hsp-val">12<sup>T+</sup></div>
-      <div class="hsp-label">Tài sản quản lý (AUM)</div>
+      <div class="hsp-label">Assets under management (AUM)</div>
     </div>
     <div class="hsp-item">
       <div class="hsp-val">3.2<sup>k</sup></div>
-      <div class="hsp-label">Nhà đầu tư tin tưởng</div>
+      <div class="hsp-label">Investors trust us</div>
     </div>
     <div class="hsp-item">
       <div class="hsp-val">18<sup>%</sup></div>
-      <div class="hsp-label">CAGR 5 năm qua</div>
+      <div class="hsp-label">5-year CAGR</div>
     </div>
     <div class="hsp-item">
       <div class="hsp-val">8<sup>+</sup></div>
-      <div class="hsp-label">Năm kinh nghiệm</div>
+      <div class="hsp-label">Years of experience</div>
     </div>
   </div>
 
   <div class="hero-scroll">
     <div class="scroll-line"></div>
-    Cuộn xuống
+    Scroll down
   </div>
 </section>
 
@@ -789,21 +803,21 @@ h2.sec-h2.light{color:var(--white);}
 <div class="ticker-band" aria-hidden="true">
   <div class="ticker-inner">
     <!-- set 1 -->
-    <div class="ticker-item">VN-Index <span class="t-sep">|</span> 1.287,45 <span class="t-up">▲ +0.82%</span></div>
-    <div class="ticker-item">HNX-Index <span class="t-sep">|</span> 228,12 <span class="t-dn">▼ -0.31%</span></div>
-    <div class="ticker-item">UPCOM-Index <span class="t-sep">|</span> 93,67 <span class="t-up">▲ +0.15%</span></div>
-    <div class="ticker-item">USD/VND <span class="t-sep">|</span> 25.340 <span class="t-up">▲ +0.05%</span></div>
-    <div class="ticker-item">Vàng SJC <span class="t-sep">|</span> 82,5 triệu/lượng <span class="t-up">▲ +1,2%</span></div>
-    <div class="ticker-item">Lãi suất 12T <span class="t-sep">|</span> 5,8%/năm <span class="t-sep">|</span> Kỳ hạn ON: 4,1%</div>
+    <div class="ticker-item">VN-Index <span class="t-sep">|</span> 1,287.45 <span class="t-up">▲ +0.82%</span></div>
+    <div class="ticker-item">HNX-Index <span class="t-sep">|</span> 228.12 <span class="t-dn">▼ -0.31%</span></div>
+    <div class="ticker-item">UPCOM-Index <span class="t-sep">|</span> 93.67 <span class="t-up">▲ +0.15%</span></div>
+    <div class="ticker-item">USD/VND <span class="t-sep">|</span> 25,340 <span class="t-up">▲ +0.05%</span></div>
+    <div class="ticker-item">SJC Gold <span class="t-sep">|</span> VND 82.5M/tael <span class="t-up">▲ +1.2%</span></div>
+    <div class="ticker-item">12M deposit rate <span class="t-sep">|</span> 5.8% p.a. <span class="t-sep">|</span> Overnight: 4.1%</div>
     <div class="ticker-item">DOBN Growth Fund <span class="t-sep">|</span> +24.3% YTD <span class="t-up">▲</span></div>
     <div class="ticker-item">DOBN Bond Fund <span class="t-sep">|</span> +9.8% YTD <span class="t-up">▲</span></div>
     <!-- set 2 (duplicate for seamless loop) -->
-    <div class="ticker-item">VN-Index <span class="t-sep">|</span> 1.287,45 <span class="t-up">▲ +0.82%</span></div>
-    <div class="ticker-item">HNX-Index <span class="t-sep">|</span> 228,12 <span class="t-dn">▼ -0.31%</span></div>
-    <div class="ticker-item">UPCOM-Index <span class="t-sep">|</span> 93,67 <span class="t-up">▲ +0.15%</span></div>
-    <div class="ticker-item">USD/VND <span class="t-sep">|</span> 25.340 <span class="t-up">▲ +0.05%</span></div>
-    <div class="ticker-item">Vàng SJC <span class="t-sep">|</span> 82,5 triệu/lượng <span class="t-up">▲ +1,2%</span></div>
-    <div class="ticker-item">Lãi suất 12T <span class="t-sep">|</span> 5,8%/năm <span class="t-sep">|</span> Kỳ hạn ON: 4,1%</div>
+    <div class="ticker-item">VN-Index <span class="t-sep">|</span> 1,287.45 <span class="t-up">▲ +0.82%</span></div>
+    <div class="ticker-item">HNX-Index <span class="t-sep">|</span> 228.12 <span class="t-dn">▼ -0.31%</span></div>
+    <div class="ticker-item">UPCOM-Index <span class="t-sep">|</span> 93.67 <span class="t-up">▲ +0.15%</span></div>
+    <div class="ticker-item">USD/VND <span class="t-sep">|</span> 25,340 <span class="t-up">▲ +0.05%</span></div>
+    <div class="ticker-item">SJC Gold <span class="t-sep">|</span> VND 82.5M/tael <span class="t-up">▲ +1.2%</span></div>
+    <div class="ticker-item">12M deposit rate <span class="t-sep">|</span> 5.8% p.a. <span class="t-sep">|</span> Overnight: 4.1%</div>
     <div class="ticker-item">DOBN Growth Fund <span class="t-sep">|</span> +24.3% YTD <span class="t-up">▲</span></div>
     <div class="ticker-item">DOBN Bond Fund <span class="t-sep">|</span> +9.8% YTD <span class="t-up">▲</span></div>
   </div>
@@ -815,8 +829,8 @@ h2.sec-h2.light{color:var(--white);}
 <section class="dobn-section">
   <div class="dobn-watermark">DOBN</div>
   <div class="dobn-header reveal">
-    <div class="etag">Triết Lý Cốt Lõi</div>
-    <h2>Bốn giá trị <em>định hình</em> chúng tôi</h2>
+    <div class="etag">Core Philosophy</div>
+    <h2>Four values that <em>define</em> us</h2>
   </div>
   <div class="dobn-grid">
     <div class="dobn-card reveal" data-l="D">
@@ -824,32 +838,32 @@ h2.sec-h2.light{color:var(--white);}
       <div class="dc-big">D</div>
       <div class="dc-word">Dedication</div>
       <div class="dc-divider"></div>
-      <div class="dc-title">Tận Tâm & Cam Kết</div>
-      <div class="dc-body">Mỗi quyết định đầu tư đều được thực hiện với sự tận tâm tuyệt đối. Chúng tôi đặt lợi ích của nhà đầu tư lên trên hết, cam kết minh bạch và bảo vệ vốn trong mọi điều kiện thị trường.</div>
+      <div class="dc-title">Dedication & Commitment</div>
+      <div class="dc-body">Every investment decision is made with complete dedication. We put investors first and are committed to transparency and capital protection in all market conditions.</div>
     </div>
     <div class="dobn-card reveal rv1" data-l="O">
       <i class="dc-icon fas fa-binoculars"></i>
       <div class="dc-big">O</div>
       <div class="dc-word">Opportunity</div>
       <div class="dc-divider"></div>
-      <div class="dc-title">Nắm Bắt Cơ Hội</div>
-      <div class="dc-body">Thị trường luôn ẩn chứa cơ hội cho người có đủ kiến thức và kỷ luật. Đội ngũ phân tích của chúng tôi liên tục tìm kiếm, đánh giá và khai thác những cơ hội sinh lời bền vững trước thị trường.</div>
+      <div class="dc-title">Seizing Opportunity</div>
+      <div class="dc-body">Markets reward knowledge and discipline. Our analysts continually find, assess and capture sustainable opportunities ahead of the market.</div>
     </div>
     <div class="dobn-card reveal rv2" data-l="B">
       <i class="dc-icon fas fa-rocket"></i>
       <div class="dc-big">B</div>
       <div class="dc-word">Beyond</div>
       <div class="dc-divider"></div>
-      <div class="dc-title">Vượt Ra Ngoài Giới Hạn</div>
-      <div class="dc-body">Chúng tôi không dừng lại ở mức trung bình. Từ hiệu suất đầu tư, dịch vụ khách hàng đến ứng dụng công nghệ — DOBN Capital luôn hướng đến tiêu chuẩn cao hơn thị trường và cao hơn kỳ vọng.</div>
+      <div class="dc-title">Going Beyond Limits</div>
+      <div class="dc-body">We never settle for average. In performance, client service and technology, DOBN Capital aims above market standards and expectations.</div>
     </div>
     <div class="dobn-card reveal rv3" data-l="N">
       <i class="dc-icon fas fa-network-wired"></i>
       <div class="dc-big">N</div>
       <div class="dc-word">Network</div>
       <div class="dc-divider"></div>
-      <div class="dc-title">Mạng Lưới Chiến Lược</div>
-      <div class="dc-body">Sức mạnh của DOBN Capital đến từ hệ sinh thái đối tác chiến lược rộng lớn — từ ngân hàng lưu ký, công ty kiểm toán quốc tế đến các tổ chức tài chính toàn cầu — tạo nền tảng vững chắc cho mọi danh mục.</div>
+      <div class="dc-title">Strategic Network</div>
+      <div class="dc-body">Our strength comes from a broad partner ecosystem, from custodian banks and international auditors to global financial institutions.</div>
     </div>
   </div>
 </section>
@@ -861,19 +875,19 @@ h2.sec-h2.light{color:var(--white);}
   <div class="perf-grid">
     <div class="perf-item reveal">
       <div class="perf-val"><span class="pv-pre">₫</span><span class="counter" data-t="12">0</span><span class="pv-suf">T+</span></div>
-      <div class="perf-label">Tài sản quản lý<br>(AUM)</div>
+      <div class="perf-label">Assets under management<br>(AUM)</div>
     </div>
     <div class="perf-item reveal rv1">
       <div class="perf-val"><span class="counter" data-t="3200">0</span><span class="pv-suf">+</span></div>
-      <div class="perf-label">Nhà đầu tư<br>tin tưởng</div>
+      <div class="perf-label">Investors<br>trust us</div>
     </div>
     <div class="perf-item reveal rv2">
       <div class="perf-val"><span class="counter" data-t="18">0</span><span class="pv-suf">%</span></div>
-      <div class="perf-label">CAGR trung bình<br>5 năm qua</div>
+      <div class="perf-label">Average CAGR<br>over 5 years</div>
     </div>
     <div class="perf-item reveal rv3">
       <div class="perf-val"><span class="counter" data-t="45">0</span><span class="pv-suf">+</span></div>
-      <div class="perf-label">Chuyên gia<br>đầu tư</div>
+      <div class="perf-label">Investment<br>professionals</div>
     </div>
   </div>
 </div>
@@ -884,52 +898,52 @@ h2.sec-h2.light{color:var(--white);}
 <section class="hp-section">
   <div class="hp-inner">
     <div class="reveal">
-      <div class="sec-tag">Dịch Vụ Của Chúng Tôi</div>
-      <h2 class="sec-h2">Giải pháp đầu tư <em>toàn diện</em><br>cho mọi nhu cầu</h2>
-      <p class="sec-sub">Từ quản lý danh mục cá nhân đến quỹ tổ chức — DOBN Capital đồng hành cùng bạn ở mỗi giai đoạn.</p>
+      <div class="sec-tag">Our Services</div>
+      <h2 class="sec-h2"><em>Complete</em> investment solutions<br>for every need</h2>
+      <p class="sec-sub">From personal portfolios to institutional funds, DOBN Capital supports you at every stage.</p>
     </div>
     <div class="services-grid">
       <a href="products.html" class="svc-card reveal">
         <div class="svc-num">01</div>
         <div class="svc-icon"><i class="fas fa-chart-line"></i></div>
-        <div class="svc-title">Quản Lý Danh Mục</div>
-        <div class="svc-body">Xây dựng và quản lý danh mục cổ phiếu, trái phiếu tùy chỉnh theo IPS riêng cho từng nhà đầu tư với tỷ lệ Sharpe tối ưu.</div>
-        <div class="svc-link">Xem thêm <i class="fas fa-arrow-right"></i></div>
+        <div class="svc-title">Portfolio Management</div>
+        <div class="svc-body">Equity and bond portfolios tailored to each investor's IPS, optimised for Sharpe ratio.</div>
+        <div class="svc-link">Learn more <i class="fas fa-arrow-right"></i></div>
       </a>
       <a href="products.html" class="svc-card reveal rv1">
         <div class="svc-num">02</div>
         <div class="svc-icon"><i class="fas fa-layer-group"></i></div>
-        <div class="svc-title">Quỹ Đầu Tư</div>
-        <div class="svc-body">DOBN Growth Fund, Bond Fund và ESG Fund — các quỹ được quản lý chuyên nghiệp với hiệu suất vượt trội so với chỉ số benchmark.</div>
-        <div class="svc-link">Xem thêm <i class="fas fa-arrow-right"></i></div>
+        <div class="svc-title">Investment Funds</div>
+        <div class="svc-body">DOBN Growth, Bond and ESG Funds, professionally managed to outperform their benchmarks.</div>
+        <div class="svc-link">Learn more <i class="fas fa-arrow-right"></i></div>
       </a>
       <a href="customer.html" class="svc-card reveal rv2">
         <div class="svc-num">03</div>
         <div class="svc-icon"><i class="fas fa-user-tie"></i></div>
-        <div class="svc-title">Tư Vấn Đầu Tư</div>
-        <div class="svc-body">Đội ngũ chuyên gia tư vấn 1:1, xây dựng kế hoạch tài chính dài hạn và chiến lược phân bổ tài sản phù hợp với từng mục tiêu.</div>
-        <div class="svc-link">Xem thêm <i class="fas fa-arrow-right"></i></div>
+        <div class="svc-title">Investment Advisory</div>
+        <div class="svc-body">One-to-one advice on long-term financial plans and asset allocation for your goals.</div>
+        <div class="svc-link">Learn more <i class="fas fa-arrow-right"></i></div>
       </a>
       <a href="products.html" class="svc-card reveal">
         <div class="svc-num">04</div>
         <div class="svc-icon"><i class="fas fa-globe-asia"></i></div>
-        <div class="svc-title">Đầu Tư Quốc Tế</div>
-        <div class="svc-body">Tiếp cận thị trường toàn cầu thông qua quỹ ETF nước ngoài và chiến lược đa dạng hoá địa lý, giảm thiểu rủi ro thị trường đơn lẻ.</div>
-        <div class="svc-link">Xem thêm <i class="fas fa-arrow-right"></i></div>
+        <div class="svc-title">International Investing</div>
+        <div class="svc-body">Global access through foreign ETFs and geographic diversification to reduce single-market risk.</div>
+        <div class="svc-link">Learn more <i class="fas fa-arrow-right"></i></div>
       </a>
       <a href="esg.html" class="svc-card reveal rv1">
         <div class="svc-num">05</div>
         <div class="svc-icon"><i class="fas fa-leaf"></i></div>
-        <div class="svc-title">Đầu Tư ESG</div>
-        <div class="svc-body">Chiến lược đầu tư tích hợp tiêu chí Môi trường, Xã hội và Quản trị — sinh lời bền vững, có trách nhiệm với cộng đồng và hành tinh.</div>
-        <div class="svc-link">Xem thêm <i class="fas fa-arrow-right"></i></div>
+        <div class="svc-title">ESG Investing</div>
+        <div class="svc-body">Strategies integrating Environmental, Social and Governance criteria for sustainable, responsible returns.</div>
+        <div class="svc-link">Learn more <i class="fas fa-arrow-right"></i></div>
       </a>
       <a href="support.html" class="svc-card reveal rv2">
         <div class="svc-num">06</div>
         <div class="svc-icon"><i class="fas fa-shield-alt"></i></div>
-        <div class="svc-title">Quản Trị Rủi Ro</div>
-        <div class="svc-body">Hệ thống giám sát rủi ro 24/7, stress-test kịch bản và kiểm soát drawdown — bảo vệ vốn trong mọi điều kiện thị trường biến động.</div>
-        <div class="svc-link">Xem thêm <i class="fas fa-arrow-right"></i></div>
+        <div class="svc-title">Risk Management</div>
+        <div class="svc-body">24/7 risk monitoring, scenario stress tests and drawdown control to protect capital.</div>
+        <div class="svc-link">Learn more <i class="fas fa-arrow-right"></i></div>
       </a>
     </div>
   </div>
@@ -942,7 +956,7 @@ h2.sec-h2.light{color:var(--white);}
   <div class="hp-inner">
     <div class="reveal" style="margin-bottom:40px">
       <div class="sec-tag">Our Business</div>
-      <h2 class="sec-h2">Hoạt động <em>thực tế</em><br>của DOBN Capital</h2>
+      <h2 class="sec-h2">DOBN Capital<br><em>in action</em></h2>
     </div>
     <div class="media-layout reveal">
       <div class="gallery-mosaic">
@@ -958,8 +972,8 @@ h2.sec-h2.light{color:var(--white);}
           <source src="intro.mp4" type="video/mp4">
         </video>
         <div class="vb-overlay">
-          <div class="vb-label">Giới thiệu</div>
-          <div class="vb-title">DOBN Capital —<br>Đối tác đầu tư tin cậy</div>
+          <div class="vb-label">Introduction</div>
+          <div class="vb-title">DOBN Capital —<br>Your trusted investment partner</div>
         </div>
       </div>
     </div>
@@ -974,45 +988,45 @@ h2.sec-h2.light{color:var(--white);}
     <div class="why-grid">
       <div>
         <div class="reveal">
-          <div class="sec-tag">Tại Sao Chọn DOBN</div>
-          <h2 class="sec-h2">Lợi thế <em>vượt trội</em> khiến chúng tôi<br>khác biệt</h2>
+          <div class="sec-tag">Why DOBN</div>
+          <h2 class="sec-h2">The <em>advantages</em> that set us<br>apart</h2>
         </div>
         <div class="why-points">
           <div class="why-point reveal rv1">
             <div class="wp-icon"><i class="fas fa-lock"></i></div>
             <div class="wp-text">
-              <h4>Độc lập hoàn toàn — không xung đột lợi ích</h4>
-              <p>Không thuộc sở hữu ngân hàng hay tập đoàn. Mọi quyết định đầu tư chỉ phục vụ lợi ích của nhà đầu tư, không chịu áp lực phân phối sản phẩm nội bộ.</p>
+              <h4>Fully independent, no conflicts of interest</h4>
+              <p>Not owned by any bank or conglomerate. Decisions serve investors only, with no pressure to sell in-house products.</p>
             </div>
           </div>
           <div class="why-point reveal rv2">
             <div class="wp-icon"><i class="fas fa-robot"></i></div>
             <div class="wp-text">
-              <h4>Công nghệ AI & Phân tích định lượng</h4>
-              <p>Mô hình machine learning xử lý hàng triệu điểm dữ liệu mỗi ngày, phát hiện tín hiệu đầu tư mà phân tích truyền thống bỏ sót.</p>
+              <h4>AI & Quantitative Analytics</h4>
+              <p>Machine learning models process millions of data points daily to find signals traditional analysis misses.</p>
             </div>
           </div>
           <div class="why-point reveal rv3">
             <div class="wp-icon"><i class="fas fa-certificate"></i></div>
             <div class="wp-text">
-              <h4>Được cấp phép & giám sát bởi UBCKNN</h4>
-              <p>Hoạt động minh bạch dưới sự giám sát của Ủy ban Chứng khoán Nhà nước. Kiểm toán hàng năm bởi KPMG. Tài sản được lưu ký độc lập tại Vietcombank.</p>
+              <h4>Licensed and supervised by the SSC</h4>
+              <p>Supervised by the State Securities Commission, audited annually by KPMG, with assets held independently at Vietcombank.</p>
             </div>
           </div>
           <div class="why-point reveal rv4">
             <div class="wp-icon"><i class="fas fa-file-alt"></i></div>
             <div class="wp-text">
-              <h4>IPS cá nhân hoá cho từng nhà đầu tư</h4>
-              <p>Mỗi khách hàng có một Tuyên Bố Chính Sách Đầu Tư riêng, đảm bảo danh mục luôn phù hợp với mục tiêu và khẩu vị rủi ro thực sự của họ.</p>
+              <h4>A personalised IPS for every investor</h4>
+              <p>Each client has an Investment Policy Statement matching the portfolio to their goals and risk appetite.</p>
             </div>
           </div>
         </div>
       </div>
       <div class="why-visual reveal">
         <div class="why-big-stat">
-          <div class="wbs-label">Hiệu suất trung bình</div>
+          <div class="wbs-label">Average performance</div>
           <div class="wbs-val">18<sup>%</sup></div>
-          <div class="wbs-sub">CAGR 5 năm (2020–2025)<br>so với VN-Index: +8.4 điểm %</div>
+          <div class="wbs-sub">5-year CAGR (2020–2025)<br>vs VN-Index: +8.4 percentage points</div>
           <div class="wbs-mini-grid">
             <div class="wbs-mini">
               <div class="mn-val">24<span>%</span></div>
@@ -1043,8 +1057,8 @@ h2.sec-h2.light{color:var(--white);}
 <section class="hp-section alt">
   <div class="hp-inner">
     <div class="reveal" style="margin-bottom:40px">
-      <div class="sec-tag">Thông Tin Dự Án</div>
-      <h2 class="sec-h2">Nhóm <em>thực hiện</em><br>DOBN Capital</h2>
+      <div class="sec-tag">Project Information</div>
+      <h2 class="sec-h2">The <em>team</em> behind<br>DOBN Capital</h2>
     </div>
     <div class="info-grid">
       <!-- General Info -->
@@ -1058,24 +1072,24 @@ h2.sec-h2.light{color:var(--white);}
         </div>
         <div class="gen-info-row">
           <div class="gir-item">
-            <div class="gir-label">Trường</div>
-            <div class="gir-value">Trường Đại Học Ngân Hàng TP. Hồ Chí Minh</div>
+            <div class="gir-label">University</div>
+            <div class="gir-value">Ho Chi Minh University of Banking</div>
           </div>
           <div class="gir-item">
-            <div class="gir-label">Môn học</div>
-            <div class="gir-value">Nghiệp vụ ngân hàng đầu tư — L16</div>
+            <div class="gir-label">Course</div>
+            <div class="gir-value">Investment Banking - Portfolio Management</div>
           </div>
           <div class="gir-item">
-            <div class="gir-label">Giảng viên hướng dẫn</div>
-            <div class="gir-value">TS. Vũ Thị Anh Thư</div>
+            <div class="gir-label">Supervisors</div>
+            <div class="gir-value">Dr. Vũ Thị Anh Thư<br>Dr. Nguyễn Duy Linh</div>
           </div>
           <div class="gir-item">
-            <div class="gir-label">Năm học</div>
+            <div class="gir-label">Academic year</div>
             <div class="gir-value">2025 — 2026</div>
           </div>
           <div class="gir-item">
-            <div class="gir-label">Tính chất</div>
-            <div class="gir-value">Demo Website — Dự án học thuật Fintech</div>
+            <div class="gir-label">Project type</div>
+            <div class="gir-value">Demo Website — Academic Fintech Project</div>
           </div>
         </div>
       </div>
@@ -1093,8 +1107,8 @@ h2.sec-h2.light{color:var(--white);}
           <colgroup><col class="col-name"><col class="col-id"></colgroup>
           <thead>
             <tr>
-              <th>Họ và Tên</th>
-              <th>Mã Sinh Viên</th>
+              <th>Full Name</th>
+              <th>Student ID</th>
             </tr>
           </thead>
           <tbody>
@@ -1118,6 +1132,26 @@ h2.sec-h2.light{color:var(--white);}
               <td><span class="member-num">5</span>Đinh Mai Thảo</td>
               <td><span class="id-tag">050611231138</span></td>
             </tr>
+            <tr>
+              <td><span class="member-num">6</span>Lý Mỹ Châu</td>
+              <td><span class="id-tag">050611230148</span></td>
+            </tr>
+            <tr>
+              <td><span class="member-num">7</span>Huỳnh Ngọc Trân Châu</td>
+              <td><span class="id-tag">050611230145</span></td>
+            </tr>
+            <tr>
+              <td><span class="member-num">8</span>Trần Ngọc Khánh</td>
+              <td><span class="id-tag">050611230497</span></td>
+            </tr>
+            <tr>
+              <td><span class="member-num">9</span>Nguyễn Hải Duy</td>
+              <td><span class="id-tag">050611230230</span></td>
+            </tr>
+            <tr>
+              <td><span class="member-num">10</span>Đoàn Mai Linh</td>
+              <td><span class="id-tag">050611230552</span></td>
+            </tr>
           </tbody>
         </table>
       </div>
@@ -1129,11 +1163,11 @@ h2.sec-h2.light{color:var(--white);}
      CTA
 ══════════════════════════════════ -->
 <div class="cta-wrap reveal">
-  <h2>Sẵn sàng bắt đầu hành trình đầu tư?</h2>
-  <p>Đội ngũ chuyên gia DOBN Capital luôn sẵn sàng tư vấn và xây dựng danh mục phù hợp với mục tiêu của bạn.</p>
+  <h2>Ready to start your investment journey?</h2>
+  <p>Our experts are ready to advise you and build a portfolio that fits your goals.</p>
   <div class="cta-btns">
-    <a href="customer.html" class="btn-cta-dark"><i class="fas fa-user-tie"></i> Gặp Chuyên Gia Tư Vấn</a>
-    <a href="products.html" class="btn-cta-outline"><i class="fas fa-briefcase"></i> Xem Sản Phẩm Đầu Tư</a>
+    <a href="customer.html" class="btn-cta-dark"><i class="fas fa-user-tie"></i> Meet an Advisor</a>
+    <a href="products.html" class="btn-cta-outline"><i class="fas fa-briefcase"></i> View Investment Products</a>
   </div>
 </div>
 
@@ -1158,7 +1192,7 @@ function runCounter(el){
     c += step;
     if(c >= t){ c = t; clearInterval(iv); }
     el.textContent = t >= 100
-      ? Math.floor(c).toLocaleString('vi-VN')
+      ? Math.floor(c).toLocaleString('en-US')
       : Math.floor(c);
   },16);
 }
